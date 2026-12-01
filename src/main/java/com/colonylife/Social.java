@@ -47,6 +47,7 @@ public class Social {
         if (tick % 2400 == 0) socialize(server);
         if (tick % 6000 == 3000 && ColonyLife.PHONE) PhoneLink.spontaneous(server);
         if (tick % 1200 == 300) Needs.check(server, tick);
+        if (ColonyLife.PHONE && tick % (Config.GRAM_INTERVAL_MIN.get() * 1200L) == 900) Gram.tick(server);
         if (tick % 1200 == 600 && ColonyLife.PHONE) // annuaire du fondateur tenu a jour (nouveaux habitants, nouvelle SIM)
             for (ServerPlayer p : server.getPlayerList().getPlayers()) PhoneLink.directory(p);
         long day = server.overworld().getDayTime() / 24000;

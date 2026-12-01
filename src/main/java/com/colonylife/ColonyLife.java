@@ -20,6 +20,7 @@ public class ColonyLife {
         MinecraftForge.EVENT_BUS.register(new Brain());
         MinecraftForge.EVENT_BUS.register(new Social());
         MinecraftForge.EVENT_BUS.register(new Events());
+        MinecraftForge.EVENT_BUS.register(new Moves());
         MinecraftForge.EVENT_BUS.addListener(LifeCommand::register);
         if (PHONE) PhoneLink.init();
     }

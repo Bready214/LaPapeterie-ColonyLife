@@ -15,6 +15,8 @@ public final class Config {
     public static final ForgeConfigSpec.IntValue COOLDOWN_TICKS;
     public static final ForgeConfigSpec.BooleanValue GREETINGS;
     public static final ForgeConfigSpec.IntValue AMBIENT_CHANCE;
+    public static final ForgeConfigSpec.IntValue GRAM_INTERVAL_MIN;
+    public static final ForgeConfigSpec.IntValue GRAM_CHANCE;
     public static final ForgeConfigSpec.IntValue BIRTH_CHANCE;
     public static final ForgeConfigSpec.BooleanValue NEED_ALERTS;
     public static final ForgeConfigSpec.IntValue EVENT_INTERVAL_MIN;
@@ -46,6 +48,10 @@ public final class Config {
                 .defineInRange("discussionsEntrePnj", 25, 0, 100);
         BIRTH_CHANCE = b.comment("Chance (%) par jour Minecraft qu'un couple de PNJ ait un enfant (si place dans la colonie)")
                 .defineInRange("naissances", 20, 0, 100);
+        b.pop();
+        b.push("minegram");
+        GRAM_INTERVAL_MIN = b.comment("Minutes entre deux passages des habitants sur MineGram (abonnements, j aime, commentaire)").defineInRange("intervalleMin", 4, 1, 120);
+        GRAM_CHANCE = b.comment("Chance (%) a chaque passage qu un habitant publie (utilise l IA)").defineInRange("chancePublication", 35, 0, 100);
         b.pop();
         b.push("evenements");
         EVENT_INTERVAL_MIN = b.comment("Toutes les combien de minutes un evenement aleatoire peut se produire (fete, dispute, reunion, veillee, ragots)")
