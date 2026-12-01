@@ -7,7 +7,7 @@ Citoyens MineColonies vivants : discussions par IA, memoire, affinite.
 | Minecraft | 1.20.1 |
 | Loader | Forge 47.x |
 | Version | 1.0.2 |
-| Auteurs | chopa |
+| Auteurs | Bready |
 
 ## Installation
 
