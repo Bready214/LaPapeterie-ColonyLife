@@ -16,14 +16,13 @@
 ## Sommaire
 
 - [Fonctionnalités](#-fonctionnalités)
-- [Prérequis](#-prérequis)
 - [Installation](#-installation)
-- [Démarrage](#-démarrage)
-- [Commandes](#-commandes)
-- [Configuration](#️-configuration)
-- [Compiler depuis les sources](#-compiler-depuis-les-sources)
+- [Prise en main](#-prise-en-main)
+- [Commandes et configuration](#-commandes-et-configuration)
 - [Confidentialité et données](#-confidentialité-et-données)
+- [Compiler depuis les sources](#-compiler-depuis-les-sources)
 - [La suite La Papeterie](#-la-suite-la-papeterie)
+- [Crédits et licence](#-crédits-et-licence)
 
 ## ✨ Fonctionnalités
 
@@ -44,7 +43,9 @@
 - Une synthèse vocale client peut utiliser Piper lorsqu’il est installé, avec les voix Windows comme solution de repli.
 - Avec **MinePhone**, les habitants peuvent être intégrés au téléphone, aux contacts, appels, SMS, alertes et MineGram.
 
-## 📦 Prérequis
+## 📦 Installation
+
+### Prérequis
 
 | Composant | Requis ? | Utilisation |
 |---|---|---|
@@ -57,7 +58,7 @@
 
 Les discussions IA envoient les messages à l’endpoint configuré. Configurez un service et une clé avant utilisation; une instance locale compatible peut être utilisée si elle est configurée.
 
-## 📥 Installation
+### Étapes
 
 1. Préparez Minecraft 1.20.1 avec Forge 47.x et installez **MineColonies** avec ses dépendances habituelles.
 2. Téléchargez `colonylife-1.1.0.jar` depuis les [Releases](../../releases/latest).
@@ -67,7 +68,7 @@ Les discussions IA envoient les messages à l’endpoint configuré. Configurez 
 
 Pour une partie multijoueur, gardez les versions de Forge et des mods cohérentes entre serveur et clients.
 
-## 🎮 Démarrage
+## 🎮 Prise en main
 
 1. Démarrez une colonie MineColonies et approchez-vous d’un citoyen.
 2. Utilisez **Maj + clic droit** sur un habitant pour ouvrir le dialogue.
@@ -75,9 +76,11 @@ Pour une partie multijoueur, gardez les versions de Forge et des mods cohérente
 4. Pour le vocal, installez Simple Voice Chat et parlez dans le groupe vocal de proximité.
 5. Configurez Piper et les voix si vous souhaitez une synthèse vocale locale sur votre client; sans Piper, le mod peut utiliser les voix Windows disponibles.
 
-## 💬 Commandes
+## 💬 Commandes et configuration
 
-### Administration (permission 2 ou 3)
+### Commandes
+
+#### Administration (permission 2 ou 3)
 
 | Commande | Permission | Effet |
 |---|---:|---|
@@ -90,7 +93,7 @@ Pour une partie multijoueur, gardez les versions de Forge et des mods cohérente
 
 La commande `/colonylifevoix` est un test **client** des voix, et non une commande d’administration serveur.
 
-## ⚙️ Configuration
+### Configuration
 
 Fichier : `config/colonylife-common.toml`.
 
@@ -112,6 +115,13 @@ Fichier : `config/colonylife-common.toml`.
 
 Les options supplémentaires (MineGram, événements et besoins) sont détaillées dans le TOML généré par Forge. Les valeurs affichées correspondent aux valeurs par défaut du code.
 
+## 🔐 Confidentialité et données
+
+- Les conversations sont envoyées à l’API indiquée par `ia.apiUrl` pour générer les réponses; les requêtes vocales utilisent l’endpoint de transcription configuré.
+- Vérifiez la politique de confidentialité et les conditions de votre fournisseur avant de transmettre du contenu.
+- Ne publiez jamais votre clé API dans un dépôt, une capture d’écran ou un journal public. Le fichier `run/config/` est un environnement local de développement et ne doit pas être partagé avec des secrets.
+- La mémoire des habitants est conservée dans les données du monde Minecraft.
+
 ## 🛠️ Compiler depuis les sources
 
 Prérequis : **JDK 17**. Certaines bibliothèques de MineColonies et les dépendances utilisées pour lancer un client de développement ne sont pas fournies dans le dépôt. Consultez le `build.gradle` et placez les JAR de développement requis dans `libs/` avant compilation si Gradle les réclame.
@@ -126,14 +136,7 @@ Prérequis : **JDK 17**. Certaines bibliothèques de MineColonies et les dépend
 
 Le JAR est généré dans `build/libs/`.
 
-## 🔐 Confidentialité et données
-
-- Les conversations sont envoyées à l’API indiquée par `ia.apiUrl` pour générer les réponses; les requêtes vocales utilisent l’endpoint de transcription configuré.
-- Vérifiez la politique de confidentialité et les conditions de votre fournisseur avant de transmettre du contenu.
-- Ne publiez jamais votre clé API dans un dépôt, une capture d’écran ou un journal public. Le fichier `run/config/` est un environnement local de développement et ne doit pas être partagé avec des secrets.
-- La mémoire des habitants est conservée dans les données du monde Minecraft.
-
-## 🧩 Mods de la suite « La Papeterie »
+## 🧩 La suite La Papeterie
 
 La Papeterie est une suite de mods développée par **Bready**, en collaboration avec **Yahiito**. Les projets restent indépendants : leurs dépendances sont indiquées dans chaque dépôt.
 
@@ -155,6 +158,8 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 | [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
 | [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
-## 📄 Licence
+## 📄 Crédits et licence
+
+Mod développé par **Bready** pour la suite La Papeterie, autour de MineColonies.
 
 Tous droits réservés.
