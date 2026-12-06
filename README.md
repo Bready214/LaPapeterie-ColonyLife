@@ -26,22 +26,41 @@
 
 ## ✨ Fonctionnalités
 
-### 🧠 Des citoyens qui se souviennent
-- Les habitants développent une **personnalité**, une mémoire des échanges et des affinités avec les joueurs et les autres citoyens.
-- Les grades et rôles de MineColonies influencent les interactions.
-- Les souvenirs et relations des citoyens sont sauvegardés dans le monde.
+### 🧠 Personnalité et mémoire
+- Chaque habitant reçoit une **personnalité** unique et stable (traits, passions).
+- Il garde des **souvenirs** de ses échanges et une **affinité** propre avec chaque joueur et chaque citoyen.
+- Les grades de la mairie MineColonies (propriétaire, officier, ami, neutre, hostile, grades perso) influencent son attitude.
+- Souvenirs, relations et mariages sont sauvegardés dans le monde.
 
-### 💬 Dialogues et vie de colonie
-- Parlez aux citoyens avec l’interface de dialogue et le chat.
-- Offrez des objets, demandez à un habitant de vous suivre ou de rester, et développez vos relations.
-- Les citoyens peuvent se saluer, discuter entre eux et prendre part à des événements de groupe.
-- Les événements peuvent inclure fêtes, réunions, veillées, ragots ou disputes.
-- Le mod tient compte des demandes et besoins MineColonies pour déclencher des alertes.
+### 💬 Dialogues par IA
+- Parlez aux citoyens dans l’interface de dialogue (**Maj + clic droit**) ou dans le chat de proximité.
+- Réponses générées par une IA (Groq par défaut, ou tout endpoint compatible OpenAI).
+- Les émotions s’affichent en particules : cœurs, joie, colère, tristesse.
 
-### 🎙️ Voix et intégrations
-- **Simple Voice Chat** permet de s’adresser aux habitants à la voix (intégration facultative).
-- Une synthèse vocale client peut utiliser Piper lorsqu’il est installé, avec les voix Windows comme solution de repli.
-- Avec **MinePhone**, les habitants peuvent être intégrés au téléphone, aux contacts, appels, SMS, alertes et MineGram.
+### 🤝 Relations et actions
+- Offrir un objet, et parfois recevoir un cadeau en retour.
+- Demander à un habitant de vous **suivre** ou de retourner à ses occupations ; il accepte selon votre grade et votre relation.
+- **Demande en mariage** (si l’affinité est suffisante), annoncée à tout le serveur.
+- Avec votre époux ou épouse : proposer d’avoir un **enfant**, qui naît dans la colonie s’il y a de la place.
+- Demander son **numéro de téléphone** (avec MinePhone).
+
+### 🏘️ Vie de colonie
+- Salutations spontanées et discussions entre habitants.
+- Naissances naturelles, selon la place disponible dans la colonie.
+- Événements de groupe : fête, réunion, veillée, ragots, dispute.
+- Les habitants connaissent leurs **besoins** (demandes MineColonies) ; demandez-leur ce qui leur manque pour voir la liste détaillée.
+- Alertes au fondateur quand un besoin traîne trop longtemps.
+
+### 🎙️ Voix
+- **Simple Voice Chat** (facultatif) : parlez aux habitants à la voix, avec transcription par un service configurable.
+- Synthèse vocale côté client avec **Piper** si installé, sinon les voix Windows ; test avec `/colonylifevoix`.
+
+### 📱 Intégration MinePhone
+- Les habitants ont un numéro, répondent aux **SMS**, décrochent et **appellent** d’eux-mêmes.
+- Fiche contact : colonie, métier, lieu de travail, situation.
+- `/colonylife annuaire` ajoute tous les habitants de vos colonies à vos contacts.
+- Besoins envoyés par SMS ou appel au fondateur s’il est loin.
+- **MineGram** : profils, publications, j’aime, commentaires et abonnements des habitants.
 
 ## 📦 Installation
 
@@ -157,6 +176,7 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 | [La Papeterie - NoCraft](https://github.com/Yahiito/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
 | [La Papeterie - PersoManager](https://github.com/Bready214/LaPapeterie-PersoManager) | Bready | Création et personnalisation du personnage (taille, carrure, tête, couleur, nom RP). |
 | [La Papeterie - Qualité](https://github.com/Yahiito/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
+| [La Papeterie - Temps](https://github.com/Yahiito/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
 | [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
 | [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
